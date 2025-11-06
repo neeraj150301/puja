@@ -1,0 +1,417 @@
+[
+  {
+    "id": "ganesh_puja",
+    "title": {"hi": "गणेश पूजा", "en": "Ganesh Puja"},
+    "image": "assets/puja_images/ganesh_puja.png",
+    "samagri": [
+      {"name": {"hi":"गणेश मूर्ति या चित्र","en":"Ganesh Idol or Picture"}, "qty":"1", "image": "assets/puja_images/ganesh_puja.png"},
+      {"name": {"hi":"लाल कपड़ा","en":"Red Cloth"}, "qty":"1", "image": "assets/samagri_images/red_cloth.png"},
+      {"name": {"hi":"चौकी या आसन","en":"Small Platform or Mat"}, "qty":"1", "image": "assets/samagri_images/chowki.png"},
+      {"name": {"hi":"मोदक","en":"Modak"}, "qty":"5-7", "image": "assets/samagri_images/modak.png"},
+      {"name": {"hi":"दूर्वा (गणेश घास)","en":"Durva Grass"}, "qty":"21 पत्तियां", "image": "assets/samagri_images/durva_grass.png"},
+      {"name": {"hi":"लाल फूल","en":"Red Flowers"}, "qty":"1 थाली", "image": "assets/samagri_images/flower.png"},
+      {"name": {"hi":"रोली (कुमकुम)","en":"Kumkum"}, "qty":"1", "image": "assets/samagri_images/kumkum.png"},
+      {"name": {"hi":"हल्दी","en":"Turmeric Powder"}, "qty":"1", "image": "assets/samagri_images/haldi.png"},
+      {"name": {"hi":"चंदन","en":"Sandalwood Paste"}, "qty":"1", "image": "assets/samagri_images/sandalwood.png"},
+      {"name": {"hi":"अक्षत (चावल)","en":"Rice Grains"}, "qty":"1 मुट्ठी", "image": "assets/samagri_images/rice.png"},
+      {"name": {"hi":"अगरबत्ती","en":"Incense Sticks"}, "qty":"5-7", "image": "assets/samagri_images/agarbatti.png"},
+      {"name": {"hi":"दीया","en":"Oil Lamp"}, "qty":"1", "image": "assets/samagri_images/diya.png"},
+      {"name": {"hi":"घी","en":"Ghee"}, "qty":"थोड़ा सा", "image": "assets/samagri_images/ghee.png"},
+      {"name": {"hi":"नैवेद्य (मिठाई)","en":"Sweet Offerings"}, "qty":"थोड़ा सा", "image": "assets/samagri_images/mithai.png"},
+      {"name": {"hi":"पानी","en":"Water"}, "qty":"1 लोटा", "image": "assets/samagri_images/water.png"},
+      {"name": {"hi":"छोटी कटोरी","en":"Small Bowls"}, "qty":"4-5", "image": "assets/samagri_images/bowl.png"}
+    ],
+    "steps": [
+      {"title":{"hi":"स्थान की तैयारी","en":"Preparation"}, "desc":{"hi":"पूजा स्थान को साफ करें। लाल कपड़ा बिछाएं और चौकी रखें।","en":"Clean the puja area. Spread the red cloth and place the platform."}},
+      {"title":{"hi":"गणेश स्थापना","en":"Idol Setup"}, "desc":{"hi":"चौकी पर गणेश जी की मूर्ति या चित्र स्थापित करें। सामने छोटी कटोरियां रखें।","en":"Place Ganesh idol/picture on the platform. Arrange small bowls in front."}},
+      {"title":{"hi":"आवाहन","en":"Invocation"}, "desc":{"hi":"दीपक जलाएं और अगरबत्ती लगाएं। गणेश जी का ध्यान करें।","en":"Light the lamp and incense. Meditate on Lord Ganesha."}},
+      {"title":{"hi":"पंचामृत स्नान","en":"Ritual Bath"}, "desc":{"hi":"जल से मूर्ति को स्नान करवाएं (चित्र होने पर छोड़ें)।","en":"If using idol, perform ritual bath with water (skip for picture)."}},
+      {"title":{"hi":"श्रृंगार","en":"Decoration"}, "desc":{"hi":"हल्दी, कुमकुम और चंदन से तिलक लगाएं। फूल चढ़ाएं।","en":"Apply tilak with turmeric, kumkum, and sandalwood. Offer flowers."}},
+      {"title":{"hi":"दूर्वा अर्पण","en":"Durva Offering"}, "desc":{"hi":"21 दूर्वा की पत्तियां चढ़ाएं, मंत्र के साथ।","en":"Offer 21 durva grass leaves while chanting mantra."}},
+      {"title":{"hi":"मोदक भोग","en":"Modak Offering"}, "desc":{"hi":"मोदक और मिठाई का भोग लगाएं।","en":"Offer modak and sweets as prasad."}},
+      {"title":{"hi":"आरती","en":"Aarti"}, "desc":{"hi":"दीपक से आरती करें और मंत्र का उच्चारण करें।","en":"Perform aarti while reciting the mantra."}}
+    ],
+    "mantras": [
+      {
+        "title":{"hi":"गणपति मूल मंत्र","en":"Ganapati Moola Mantra"},
+        "text":"ॐ गं गणपतये नमः",
+        "ttsPreferred": true
+      },
+      {
+        "title":{"hi":"गणेश आरती","en":"Ganesh Aarti"},
+        "text":"जय गणेश जय गणेश जय गणेश देवा। माता जाकी पार्वती पिता महादेवा॥",
+        "ttsPreferred": true
+      },
+      {
+        "title":{"hi":"प्रार्थना","en":"Closing Prayer"},
+        "text":"वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+        "ttsPreferred": true
+      }
+    ]
+  },
+  {
+  "id": "satyanarayan_puja",
+  "title": {
+    "hi": "सत्यनारायण पूजा",
+    "en": "Satyanarayan Puja"
+  },
+    "image": "assets/puja_images/satyanarayan_puja.png",
+
+  "samagri": [
+    {"name": {"hi": "श्री विष्णु/सत्यनारायण भगवान की मूर्ति या चित्र", "en": "Satyanarayan Idol or Picture"}, "qty": "1", "image": "assets/puja_images/satyanarayan_puja.png"},
+    {"name": {"hi": "पीला कपड़ा", "en": "Yellow Cloth"}, "qty": "1", "image": "assets/samagri_images/yellow_cloth.png"},
+    {"name": {"hi": "चौकी या आसन", "en": "Small Platform or Mat"}, "qty": "1", "image": "assets/samagri_images/chowki.png"},
+    {"name": {"hi": "कलश (घड़ा)", "en": "Kalash (Sacred Pot)"}, "qty": "1", "image": "assets/samagri_images/water.png"},
+    {"name": {"hi": "आम के पत्ते", "en": "Mango Leaves"}, "qty": "5", "image": "assets/samagri_images/aam_leaves.png"},
+    {"name": {"hi": "नारियल", "en": "Coconut"}, "qty": "1", "image": "assets/samagri_images/coconut.png"},
+    {"name": {"hi": "चावल (अक्षत)", "en": "Rice Grains"}, "qty": "1 मुट्ठी", "image": "assets/samagri_images/rice.png"},
+    {"name": {"hi": "चंदन", "en": "Sandalwood Paste"}, "qty": "1", "image": "assets/samagri_images/sandalwood.png"},
+    {"name": {"hi": "हल्दी", "en": "Turmeric Powder"}, "qty": "1", "image": "assets/samagri_images/haldi.png"},
+    {"name": {"hi": "कुमकुम", "en": "Kumkum"}, "qty": "1", "image": "assets/samagri_images/kumkum.png"},
+    {"name": {"hi": "फूल", "en": "Flowers"}, "qty": "1 थाली", "image": "assets/samagri_images/flower.png"},
+    {"name": {"hi": "अगरबत्ती", "en": "Incense Sticks"}, "qty": "5-7", "image": "assets/samagri_images/agarbatti.png"},
+    {"name": {"hi": "दीया", "en": "Oil Lamp"}, "qty": "1", "image": "assets/samagri_images/diya.png"},
+    {"name": {"hi": "घी", "en": "Ghee"}, "qty": "थोड़ा सा", "image": "assets/samagri_images/ghee.png"},
+    {"name": {"hi": "नैवेद्य (मिठाई/पंचामृत)", "en": "Sweet Offerings or Panchamrit"}, "qty": "थोड़ा सा", "image": "assets/samagri_images/mithai.png"},
+    {"name": {"hi": "पानी", "en": "Water"}, "qty": "1 लोटा", "image": "assets/samagri_images/water.png"},
+    {"name": {"hi": "छोटी कटोरी", "en": "Small Bowls"}, "qty": "4-5", "image": "assets/samagri_images/bowl.png"},
+    {"name": {"hi": "तुलसी पत्ते", "en": "Tulsi Leaves"}, "qty": "11", "image": "assets/samagri_images/tulsi.png"},
+    {"name": {"hi": "केला", "en": "Banana"}, "qty": "2", "image": "assets/samagri_images/banana.png"}
+  ],
+  "steps": [
+    {"title": {"hi": "स्थान की तैयारी", "en": "Preparation"}, "desc": {"hi": "पूजा स्थान को साफ करें, पीला कपड़ा बिछाएं और चौकी रखें।", "en": "Clean the puja area, spread a yellow cloth, and place the platform."}},
+    {"title": {"hi": "भगवान की स्थापना", "en": "Deity Placement"}, "desc": {"hi": "चौकी पर श्री सत्यनारायण भगवान की मूर्ति या चित्र स्थापित करें।", "en": "Place Lord Satyanarayan’s idol or picture on the platform."}},
+    {"title": {"hi": "कलश स्थापना", "en": "Kalash Setup"}, "desc": {"hi": "कलश में जल भरें, ऊपर नारियल और आम के पत्ते रखें।", "en": "Fill the kalash with water and place coconut with mango leaves on top."}},
+    {"title": {"hi": "आवाहन और ध्यान", "en": "Invocation"}, "desc": {"hi": "दीपक जलाएं, भगवान का ध्यान करें और आह्वान मंत्र बोलें।", "en": "Light the lamp, meditate, and recite the invocation mantra."}},
+    {"title": {"hi": "पंचामृत स्नान", "en": "Ritual Bath"}, "desc": {"hi": "भगवान को पंचामृत से स्नान करवाएं (या प्रतीकात्मक रूप से जल से छिड़कें)।", "en": "Bathe the deity with Panchamrit or sprinkle water symbolically."}},
+    {"title": {"hi": "श्रृंगार", "en": "Decoration"}, "desc": {"hi": "भगवान को चंदन, हल्दी, कुमकुम और फूल चढ़ाएं।", "en": "Offer sandalwood, turmeric, kumkum, and flowers."}},
+    {"title": {"hi": "तुलसी और नैवेद्य अर्पण", "en": "Offerings"}, "desc": {"hi": "तुलसी पत्ते, केला और नैवेद्य अर्पित करें।", "en": "Offer tulsi leaves, bananas, and sweets to the deity."}},
+    {"title": {"hi": "सत्यनारायण कथा", "en": "Story Recitation"}, "desc": {"hi": "सत्यनारायण कथा का पाठ करें या सुनें।", "en": "Read or listen to the Satyanarayan Katha."}},
+    {"title": {"hi": "आरती और प्रार्थना", "en": "Aarti & Prayer"}, "desc": {"hi": "दीपक से आरती करें और सभी परिवार के साथ भगवान की जय बोलें।", "en": "Perform aarti with lamp and chant together."}}
+  ],
+  "mantras": [
+    {
+      "title": {"hi": "सत्यनारायण मूल मंत्र", "en": "Satyanarayan Moola Mantra"},
+      "text": "ॐ नमो भगवते वासुदेवाय नमः।",
+      "ttsPreferred": true
+    },
+    {
+      "title": {"hi": "आरती", "en": "Aarti"},
+      "text": "ॐ जय जगदीश हरे, स्वामी जय जगदीश हरे। भक्त जनों के संकट, क्षण में दूर करे॥",
+      "ttsPreferred": true
+    },
+    {
+      "title": {"hi": "प्रार्थना", "en": "Closing Prayer"},
+      "text": "शान्तिः शान्तिः शान्तिः। सर्वे भवन्तु सुखिनः, सर्वे सन्तु निरामयाः॥",
+      "ttsPreferred": true
+    }
+  ]
+}
+,
+  {
+    "id": "ganesh_puja_basic3",
+    "title": {"hi": "गणेश पूजा", "en": "Ganesh Puja"},
+    "image": "assets/puja_images/ganesh_puja.png",
+
+    "samagri": [
+      {"name": {"hi":"गणेश मूर्ति या चित्र","en":"Ganesh Idol or Picture"}, "qty":"1", "image": "assets/puja_images/ganesh_puja.png"},
+      {"name": {"hi":"लाल कपड़ा","en":"Red Cloth"}, "qty":"1", "image": "assets/samagri_images/red_cloth.png"},
+      {"name": {"hi":"चौकी या आसन","en":"Small Platform or Mat"}, "qty":"1"},
+      {"name": {"hi":"मोदक","en":"Modak"}, "qty":"5-7", "image": "assets/samagri_images/modak.png" },
+      {"name": {"hi":"दूर्वा (गणेश घास)","en":"Durva Grass"}, "qty":"21 पत्तियां"},
+      {"name": {"hi":"लाल फूल","en":"Red Flowers"}, "qty":"1 थाली"},
+      {"name": {"hi":"रोली (कुमकुम)","en":"Kumkum"}, "qty":"1"},
+      {"name": {"hi":"हल्दी","en":"Turmeric Powder"}, "qty":"1"},
+      {"name": {"hi":"चंदन","en":"Sandalwood Paste"}, "qty":"1"},
+      {"name": {"hi":"अक्षत (चावल)","en":"Rice Grains"}, "qty":"1 मुट्ठी"},
+      {"name": {"hi":"अगरबत्ती","en":"Incense Sticks"}, "qty":"5-7", "image": "assets/samagri_images/agarbatti.png"},
+      {"name": {"hi":"दीया","en":"Oil Lamp"}, "qty":"1"},
+      {"name": {"hi":"घी","en":"Ghee"}, "qty":"थोड़ा सा"},
+      {"name": {"hi":"नैवेद्य (मिठाई)","en":"Sweet Offerings"}, "qty":"थोड़ा सा"},
+      {"name": {"hi":"पानी","en":"Water"}, "qty":"1 लोटा"},
+      {"name": {"hi":"छोटी कटोरी","en":"Small Bowls"}, "qty":"4-5"}
+    ],
+    "steps": [
+      {"title":{"hi":"स्थान की तैयारी","en":"Preparation"}, "desc":{"hi":"पूजा स्थान को साफ करें। लाल कपड़ा बिछाएं और चौकी रखें।","en":"Clean the puja area. Spread the red cloth and place the platform."}},
+      {"title":{"hi":"गणेश स्थापना","en":"Idol Setup"}, "desc":{"hi":"चौकी पर गणेश जी की मूर्ति या चित्र स्थापित करें। सामने छोटी कटोरियां रखें।","en":"Place Ganesh idol/picture on the platform. Arrange small bowls in front."}},
+      {"title":{"hi":"आवाहन","en":"Invocation"}, "desc":{"hi":"दीपक जलाएं और अगरबत्ती लगाएं। गणेश जी का ध्यान करें।","en":"Light the lamp and incense. Meditate on Lord Ganesha."}},
+      {"title":{"hi":"पंचामृत स्नान","en":"Ritual Bath"}, "desc":{"hi":"जल से मूर्ति को स्नान करवाएं (चित्र होने पर छोड़ें)।","en":"If using idol, perform ritual bath with water (skip for picture)."}},
+      {"title":{"hi":"श्रृंगार","en":"Decoration"}, "desc":{"hi":"हल्दी, कुमकुम और चंदन से तिलक लगाएं। फूल चढ़ाएं।","en":"Apply tilak with turmeric, kumkum, and sandalwood. Offer flowers."}},
+      {"title":{"hi":"दूर्वा अर्पण","en":"Durva Offering"}, "desc":{"hi":"21 दूर्वा की पत्तियां चढ़ाएं, मंत्र के साथ।","en":"Offer 21 durva grass leaves while chanting mantra."}},
+      {"title":{"hi":"मोदक भोग","en":"Modak Offering"}, "desc":{"hi":"मोदक और मिठाई का भोग लगाएं।","en":"Offer modak and sweets as prasad."}},
+      {"title":{"hi":"आरती","en":"Aarti"}, "desc":{"hi":"दीपक से आरती करें और मंत्र का उच्चारण करें।","en":"Perform aarti while reciting the mantra."}}
+    ],
+    "mantras": [
+      {
+        "title":{"hi":"गणपति मूल मंत्र","en":"Ganapati Moola Mantra"},
+        "text":"ॐ गं गणपतये नमः",
+        "ttsPreferred": true
+      },
+      {
+        "title":{"hi":"गणेश आरती","en":"Ganesh Aarti"},
+        "text":"जय गणेश जय गणेश जय गणेश देवा। माता जाकी पार्वती पिता महादेवा॥",
+        "ttsPreferred": true
+      },
+      {
+        "title":{"hi":"प्रार्थना","en":"Closing Prayer"},
+        "text":"वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+        "ttsPreferred": true
+      }
+    ]
+  },
+  {
+    "id": "ganesh_puja_basi4c",
+    "title": {"hi": "गणेश पूजा", "en": "Ganesh Puja"},
+    "image": "assets/puja_images/ganesh_puja.png",
+
+    "samagri": [
+      {"name": {"hi":"गणेश मूर्ति या चित्र","en":"Ganesh Idol or Picture"}, "qty":"1", "image": "assets/puja_images/ganesh_puja.png"},
+      {"name": {"hi":"लाल कपड़ा","en":"Red Cloth"}, "qty":"1", "image": "assets/samagri_images/red_cloth.png"},
+      {"name": {"hi":"चौकी या आसन","en":"Small Platform or Mat"}, "qty":"1"},
+      {"name": {"hi":"मोदक","en":"Modak"}, "qty":"5-7", "image": "assets/samagri_images/modak.png" },
+      {"name": {"hi":"दूर्वा (गणेश घास)","en":"Durva Grass"}, "qty":"21 पत्तियां"},
+      {"name": {"hi":"लाल फूल","en":"Red Flowers"}, "qty":"1 थाली"},
+      {"name": {"hi":"रोली (कुमकुम)","en":"Kumkum"}, "qty":"1"},
+      {"name": {"hi":"हल्दी","en":"Turmeric Powder"}, "qty":"1"},
+      {"name": {"hi":"चंदन","en":"Sandalwood Paste"}, "qty":"1"},
+      {"name": {"hi":"अक्षत (चावल)","en":"Rice Grains"}, "qty":"1 मुट्ठी"},
+      {"name": {"hi":"अगरबत्ती","en":"Incense Sticks"}, "qty":"5-7", "image": "assets/samagri_images/agarbatti.png"},
+      {"name": {"hi":"दीया","en":"Oil Lamp"}, "qty":"1"},
+      {"name": {"hi":"घी","en":"Ghee"}, "qty":"थोड़ा सा"},
+      {"name": {"hi":"नैवेद्य (मिठाई)","en":"Sweet Offerings"}, "qty":"थोड़ा सा"},
+      {"name": {"hi":"पानी","en":"Water"}, "qty":"1 लोटा"},
+      {"name": {"hi":"छोटी कटोरी","en":"Small Bowls"}, "qty":"4-5"}
+    ],
+    "steps": [
+      {"title":{"hi":"स्थान की तैयारी","en":"Preparation"}, "desc":{"hi":"पूजा स्थान को साफ करें। लाल कपड़ा बिछाएं और चौकी रखें।","en":"Clean the puja area. Spread the red cloth and place the platform."}},
+      {"title":{"hi":"गणेश स्थापना","en":"Idol Setup"}, "desc":{"hi":"चौकी पर गणेश जी की मूर्ति या चित्र स्थापित करें। सामने छोटी कटोरियां रखें।","en":"Place Ganesh idol/picture on the platform. Arrange small bowls in front."}},
+      {"title":{"hi":"आवाहन","en":"Invocation"}, "desc":{"hi":"दीपक जलाएं और अगरबत्ती लगाएं। गणेश जी का ध्यान करें।","en":"Light the lamp and incense. Meditate on Lord Ganesha."}},
+      {"title":{"hi":"पंचामृत स्नान","en":"Ritual Bath"}, "desc":{"hi":"जल से मूर्ति को स्नान करवाएं (चित्र होने पर छोड़ें)।","en":"If using idol, perform ritual bath with water (skip for picture)."}},
+      {"title":{"hi":"श्रृंगार","en":"Decoration"}, "desc":{"hi":"हल्दी, कुमकुम और चंदन से तिलक लगाएं। फूल चढ़ाएं।","en":"Apply tilak with turmeric, kumkum, and sandalwood. Offer flowers."}},
+      {"title":{"hi":"दूर्वा अर्पण","en":"Durva Offering"}, "desc":{"hi":"21 दूर्वा की पत्तियां चढ़ाएं, मंत्र के साथ।","en":"Offer 21 durva grass leaves while chanting mantra."}},
+      {"title":{"hi":"मोदक भोग","en":"Modak Offering"}, "desc":{"hi":"मोदक और मिठाई का भोग लगाएं।","en":"Offer modak and sweets as prasad."}},
+      {"title":{"hi":"आरती","en":"Aarti"}, "desc":{"hi":"दीपक से आरती करें और मंत्र का उच्चारण करें।","en":"Perform aarti while reciting the mantra."}}
+    ],
+    "mantras": [
+      {
+        "title":{"hi":"गणपति मूल मंत्र","en":"Ganapati Moola Mantra"},
+        "text":"ॐ गं गणपतये नमः",
+        "ttsPreferred": true
+      },
+      {
+        "title":{"hi":"गणेश आरती","en":"Ganesh Aarti"},
+        "text":"जय गणेश जय गणेश जय गणेश देवा। माता जाकी पार्वती पिता महादेवा॥",
+        "ttsPreferred": true
+      },
+      {
+        "title":{"hi":"प्रार्थना","en":"Closing Prayer"},
+        "text":"वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+        "ttsPreferred": true
+      }
+    ]
+  },
+  {
+    "id": "ganesh_puja_basic5",
+    "title": {"hi": "गणेश पूजा", "en": "Ganesh Puja"},
+    "image": "assets/puja_images/ganesh_puja.png",
+
+    "samagri": [
+      {"name": {"hi":"गणेश मूर्ति या चित्र","en":"Ganesh Idol or Picture"}, "qty":"1", "image": "assets/puja_images/ganesh_puja.png"},
+      {"name": {"hi":"लाल कपड़ा","en":"Red Cloth"}, "qty":"1", "image": "assets/samagri_images/red_cloth.png"},
+      {"name": {"hi":"चौकी या आसन","en":"Small Platform or Mat"}, "qty":"1"},
+      {"name": {"hi":"मोदक","en":"Modak"}, "qty":"5-7", "image": "assets/samagri_images/modak.png" },
+      {"name": {"hi":"दूर्वा (गणेश घास)","en":"Durva Grass"}, "qty":"21 पत्तियां"},
+      {"name": {"hi":"लाल फूल","en":"Red Flowers"}, "qty":"1 थाली"},
+      {"name": {"hi":"रोली (कुमकुम)","en":"Kumkum"}, "qty":"1"},
+      {"name": {"hi":"हल्दी","en":"Turmeric Powder"}, "qty":"1"},
+      {"name": {"hi":"चंदन","en":"Sandalwood Paste"}, "qty":"1"},
+      {"name": {"hi":"अक्षत (चावल)","en":"Rice Grains"}, "qty":"1 मुट्ठी"},
+      {"name": {"hi":"अगरबत्ती","en":"Incense Sticks"}, "qty":"5-7", "image": "assets/samagri_images/agarbatti.png"},
+      {"name": {"hi":"दीया","en":"Oil Lamp"}, "qty":"1"},
+      {"name": {"hi":"घी","en":"Ghee"}, "qty":"थोड़ा सा"},
+      {"name": {"hi":"नैवेद्य (मिठाई)","en":"Sweet Offerings"}, "qty":"थोड़ा सा"},
+      {"name": {"hi":"पानी","en":"Water"}, "qty":"1 लोटा"},
+      {"name": {"hi":"छोटी कटोरी","en":"Small Bowls"}, "qty":"4-5"}
+    ],
+    "steps": [
+      {"title":{"hi":"स्थान की तैयारी","en":"Preparation"}, "desc":{"hi":"पूजा स्थान को साफ करें। लाल कपड़ा बिछाएं और चौकी रखें।","en":"Clean the puja area. Spread the red cloth and place the platform."}},
+      {"title":{"hi":"गणेश स्थापना","en":"Idol Setup"}, "desc":{"hi":"चौकी पर गणेश जी की मूर्ति या चित्र स्थापित करें। सामने छोटी कटोरियां रखें।","en":"Place Ganesh idol/picture on the platform. Arrange small bowls in front."}},
+      {"title":{"hi":"आवाहन","en":"Invocation"}, "desc":{"hi":"दीपक जलाएं और अगरबत्ती लगाएं। गणेश जी का ध्यान करें।","en":"Light the lamp and incense. Meditate on Lord Ganesha."}},
+      {"title":{"hi":"पंचामृत स्नान","en":"Ritual Bath"}, "desc":{"hi":"जल से मूर्ति को स्नान करवाएं (चित्र होने पर छोड़ें)।","en":"If using idol, perform ritual bath with water (skip for picture)."}},
+      {"title":{"hi":"श्रृंगार","en":"Decoration"}, "desc":{"hi":"हल्दी, कुमकुम और चंदन से तिलक लगाएं। फूल चढ़ाएं।","en":"Apply tilak with turmeric, kumkum, and sandalwood. Offer flowers."}},
+      {"title":{"hi":"दूर्वा अर्पण","en":"Durva Offering"}, "desc":{"hi":"21 दूर्वा की पत्तियां चढ़ाएं, मंत्र के साथ।","en":"Offer 21 durva grass leaves while chanting mantra."}},
+      {"title":{"hi":"मोदक भोग","en":"Modak Offering"}, "desc":{"hi":"मोदक और मिठाई का भोग लगाएं।","en":"Offer modak and sweets as prasad."}},
+      {"title":{"hi":"आरती","en":"Aarti"}, "desc":{"hi":"दीपक से आरती करें और मंत्र का उच्चारण करें।","en":"Perform aarti while reciting the mantra."}}
+    ],
+    "mantras": [
+      {
+        "title":{"hi":"गणपति मूल मंत्र","en":"Ganapati Moola Mantra"},
+        "text":"ॐ गं गणपतये नमः",
+        "ttsPreferred": true
+      },
+      {
+        "title":{"hi":"गणेश आरती","en":"Ganesh Aarti"},
+        "text":"जय गणेश जय गणेश जय गणेश देवा। माता जाकी पार्वती पिता महादेवा॥",
+        "ttsPreferred": true
+      },
+      {
+        "title":{"hi":"प्रार्थना","en":"Closing Prayer"},
+        "text":"वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+        "ttsPreferred": true
+      }
+    ]
+  },
+  {
+    "id": "ganesh_puja_basic6",
+    "title": {"hi": "गणेश पूजा", "en": "Ganesh Puja"},
+    "image": "assets/puja_images/ganesh_puja.png",
+
+    "samagri": [
+      {"name": {"hi":"गणेश मूर्ति या चित्र","en":"Ganesh Idol or Picture"}, "qty":"1", "image": "assets/puja_images/ganesh_puja.png"},
+      {"name": {"hi":"लाल कपड़ा","en":"Red Cloth"}, "qty":"1", "image": "assets/samagri_images/red_cloth.png"},
+      {"name": {"hi":"चौकी या आसन","en":"Small Platform or Mat"}, "qty":"1"},
+      {"name": {"hi":"मोदक","en":"Modak"}, "qty":"5-7", "image": "assets/samagri_images/modak.png" },
+      {"name": {"hi":"दूर्वा (गणेश घास)","en":"Durva Grass"}, "qty":"21 पत्तियां"},
+      {"name": {"hi":"लाल फूल","en":"Red Flowers"}, "qty":"1 थाली"},
+      {"name": {"hi":"रोली (कुमकुम)","en":"Kumkum"}, "qty":"1"},
+      {"name": {"hi":"हल्दी","en":"Turmeric Powder"}, "qty":"1"},
+      {"name": {"hi":"चंदन","en":"Sandalwood Paste"}, "qty":"1"},
+      {"name": {"hi":"अक्षत (चावल)","en":"Rice Grains"}, "qty":"1 मुट्ठी"},
+      {"name": {"hi":"अगरबत्ती","en":"Incense Sticks"}, "qty":"5-7", "image": "assets/samagri_images/agarbatti.png"},
+      {"name": {"hi":"दीया","en":"Oil Lamp"}, "qty":"1"},
+      {"name": {"hi":"घी","en":"Ghee"}, "qty":"थोड़ा सा"},
+      {"name": {"hi":"नैवेद्य (मिठाई)","en":"Sweet Offerings"}, "qty":"थोड़ा सा"},
+      {"name": {"hi":"पानी","en":"Water"}, "qty":"1 लोटा"},
+      {"name": {"hi":"छोटी कटोरी","en":"Small Bowls"}, "qty":"4-5"}
+    ],
+    "steps": [
+      {"title":{"hi":"स्थान की तैयारी","en":"Preparation"}, "desc":{"hi":"पूजा स्थान को साफ करें। लाल कपड़ा बिछाएं और चौकी रखें।","en":"Clean the puja area. Spread the red cloth and place the platform."}},
+      {"title":{"hi":"गणेश स्थापना","en":"Idol Setup"}, "desc":{"hi":"चौकी पर गणेश जी की मूर्ति या चित्र स्थापित करें। सामने छोटी कटोरियां रखें।","en":"Place Ganesh idol/picture on the platform. Arrange small bowls in front."}},
+      {"title":{"hi":"आवाहन","en":"Invocation"}, "desc":{"hi":"दीपक जलाएं और अगरबत्ती लगाएं। गणेश जी का ध्यान करें।","en":"Light the lamp and incense. Meditate on Lord Ganesha."}},
+      {"title":{"hi":"पंचामृत स्नान","en":"Ritual Bath"}, "desc":{"hi":"जल से मूर्ति को स्नान करवाएं (चित्र होने पर छोड़ें)।","en":"If using idol, perform ritual bath with water (skip for picture)."}},
+      {"title":{"hi":"श्रृंगार","en":"Decoration"}, "desc":{"hi":"हल्दी, कुमकुम और चंदन से तिलक लगाएं। फूल चढ़ाएं।","en":"Apply tilak with turmeric, kumkum, and sandalwood. Offer flowers."}},
+      {"title":{"hi":"दूर्वा अर्पण","en":"Durva Offering"}, "desc":{"hi":"21 दूर्वा की पत्तियां चढ़ाएं, मंत्र के साथ।","en":"Offer 21 durva grass leaves while chanting mantra."}},
+      {"title":{"hi":"मोदक भोग","en":"Modak Offering"}, "desc":{"hi":"मोदक और मिठाई का भोग लगाएं।","en":"Offer modak and sweets as prasad."}},
+      {"title":{"hi":"आरती","en":"Aarti"}, "desc":{"hi":"दीपक से आरती करें और मंत्र का उच्चारण करें।","en":"Perform aarti while reciting the mantra."}}
+    ],
+    "mantras": [
+      {
+        "title":{"hi":"गणपति मूल मंत्र","en":"Ganapati Moola Mantra"},
+        "text":"ॐ गं गणपतये नमः",
+        "ttsPreferred": true
+      },
+      {
+        "title":{"hi":"गणेश आरती","en":"Ganesh Aarti"},
+        "text":"जय गणेश जय गणेश जय गणेश देवा। माता जाकी पार्वती पिता महादेवा॥",
+        "ttsPreferred": true
+      },
+      {
+        "title":{"hi":"प्रार्थना","en":"Closing Prayer"},
+        "text":"वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+        "ttsPreferred": true
+      }
+    ]
+  },
+  {
+    "id": "ganesh_puja_basic7",
+    "title": {"hi": "गणेश पूजा", "en": "Ganesh Puja"},
+    "image": "assets/puja_images/ganesh_puja.png",
+
+    "samagri": [
+      {"name": {"hi":"गणेश मूर्ति या चित्र","en":"Ganesh Idol or Picture"}, "qty":"1", "image": "assets/puja_images/ganesh_puja.png"},
+      {"name": {"hi":"लाल कपड़ा","en":"Red Cloth"}, "qty":"1", "image": "assets/samagri_images/red_cloth.png"},
+      {"name": {"hi":"चौकी या आसन","en":"Small Platform or Mat"}, "qty":"1"},
+      {"name": {"hi":"मोदक","en":"Modak"}, "qty":"5-7", "image": "assets/samagri_images/modak.png" },
+      {"name": {"hi":"दूर्वा (गणेश घास)","en":"Durva Grass"}, "qty":"21 पत्तियां"},
+      {"name": {"hi":"लाल फूल","en":"Red Flowers"}, "qty":"1 थाली"},
+      {"name": {"hi":"रोली (कुमकुम)","en":"Kumkum"}, "qty":"1"},
+      {"name": {"hi":"हल्दी","en":"Turmeric Powder"}, "qty":"1"},
+      {"name": {"hi":"चंदन","en":"Sandalwood Paste"}, "qty":"1"},
+      {"name": {"hi":"अक्षत (चावल)","en":"Rice Grains"}, "qty":"1 मुट्ठी"},
+      {"name": {"hi":"अगरबत्ती","en":"Incense Sticks"}, "qty":"5-7", "image": "assets/samagri_images/agarbatti.png"},
+      {"name": {"hi":"दीया","en":"Oil Lamp"}, "qty":"1"},
+      {"name": {"hi":"घी","en":"Ghee"}, "qty":"थोड़ा सा"},
+      {"name": {"hi":"नैवेद्य (मिठाई)","en":"Sweet Offerings"}, "qty":"थोड़ा सा"},
+      {"name": {"hi":"पानी","en":"Water"}, "qty":"1 लोटा"},
+      {"name": {"hi":"छोटी कटोरी","en":"Small Bowls"}, "qty":"4-5"}
+    ],
+    "steps": [
+      {"title":{"hi":"स्थान की तैयारी","en":"Preparation"}, "desc":{"hi":"पूजा स्थान को साफ करें। लाल कपड़ा बिछाएं और चौकी रखें।","en":"Clean the puja area. Spread the red cloth and place the platform."}},
+      {"title":{"hi":"गणेश स्थापना","en":"Idol Setup"}, "desc":{"hi":"चौकी पर गणेश जी की मूर्ति या चित्र स्थापित करें। सामने छोटी कटोरियां रखें।","en":"Place Ganesh idol/picture on the platform. Arrange small bowls in front."}},
+      {"title":{"hi":"आवाहन","en":"Invocation"}, "desc":{"hi":"दीपक जलाएं और अगरबत्ती लगाएं। गणेश जी का ध्यान करें।","en":"Light the lamp and incense. Meditate on Lord Ganesha."}},
+      {"title":{"hi":"पंचामृत स्नान","en":"Ritual Bath"}, "desc":{"hi":"जल से मूर्ति को स्नान करवाएं (चित्र होने पर छोड़ें)।","en":"If using idol, perform ritual bath with water (skip for picture)."}},
+      {"title":{"hi":"श्रृंगार","en":"Decoration"}, "desc":{"hi":"हल्दी, कुमकुम और चंदन से तिलक लगाएं। फूल चढ़ाएं।","en":"Apply tilak with turmeric, kumkum, and sandalwood. Offer flowers."}},
+      {"title":{"hi":"दूर्वा अर्पण","en":"Durva Offering"}, "desc":{"hi":"21 दूर्वा की पत्तियां चढ़ाएं, मंत्र के साथ।","en":"Offer 21 durva grass leaves while chanting mantra."}},
+      {"title":{"hi":"मोदक भोग","en":"Modak Offering"}, "desc":{"hi":"मोदक और मिठाई का भोग लगाएं।","en":"Offer modak and sweets as prasad."}},
+      {"title":{"hi":"आरती","en":"Aarti"}, "desc":{"hi":"दीपक से आरती करें और मंत्र का उच्चारण करें।","en":"Perform aarti while reciting the mantra."}}
+    ],
+    "mantras": [
+      {
+        "title":{"hi":"गणपति मूल मंत्र","en":"Ganapati Moola Mantra"},
+        "text":"ॐ गं गणपतये नमः",
+        "ttsPreferred": true
+      },
+      {
+        "title":{"hi":"गणेश आरती","en":"Ganesh Aarti"},
+        "text":"जय गणेश जय गणेश जय गणेश देवा। माता जाकी पार्वती पिता महादेवा॥",
+        "ttsPreferred": true
+      },
+      {
+        "title":{"hi":"प्रार्थना","en":"Closing Prayer"},
+        "text":"वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+        "ttsPreferred": true
+      }
+    ]
+  },
+  {
+    "id": "ganesh_puja_basi8c",
+    "title": {"hi": "गणेश पूजा", "en": "Ganesh Puja"},
+    "image": "assets/puja_images/ganesh_puja.png",
+
+    "samagri": [
+      {"name": {"hi":"गणेश मूर्ति या चित्र","en":"Ganesh Idol or Picture"}, "qty":"1", "image": "assets/puja_images/ganesh_puja.png"},
+      {"name": {"hi":"लाल कपड़ा","en":"Red Cloth"}, "qty":"1", "image": "assets/samagri_images/red_cloth.png"},
+      {"name": {"hi":"चौकी या आसन","en":"Small Platform or Mat"}, "qty":"1"},
+      {"name": {"hi":"मोदक","en":"Modak"}, "qty":"5-7", "image": "assets/samagri_images/modak.png" },
+      {"name": {"hi":"दूर्वा (गणेश घास)","en":"Durva Grass"}, "qty":"21 पत्तियां"},
+      {"name": {"hi":"लाल फूल","en":"Red Flowers"}, "qty":"1 थाली"},
+      {"name": {"hi":"रोली (कुमकुम)","en":"Kumkum"}, "qty":"1"},
+      {"name": {"hi":"हल्दी","en":"Turmeric Powder"}, "qty":"1"},
+      {"name": {"hi":"चंदन","en":"Sandalwood Paste"}, "qty":"1"},
+      {"name": {"hi":"अक्षत (चावल)","en":"Rice Grains"}, "qty":"1 मुट्ठी"},
+      {"name": {"hi":"अगरबत्ती","en":"Incense Sticks"}, "qty":"5-7", "image": "assets/samagri_images/agarbatti.png"},
+      {"name": {"hi":"दीया","en":"Oil Lamp"}, "qty":"1"},
+      {"name": {"hi":"घी","en":"Ghee"}, "qty":"थोड़ा सा"},
+      {"name": {"hi":"नैवेद्य (मिठाई)","en":"Sweet Offerings"}, "qty":"थोड़ा सा"},
+      {"name": {"hi":"पानी","en":"Water"}, "qty":"1 लोटा"},
+      {"name": {"hi":"छोटी कटोरी","en":"Small Bowls"}, "qty":"4-5"}
+    ],
+    "steps": [
+      {"title":{"hi":"स्थान की तैयारी","en":"Preparation"}, "desc":{"hi":"पूजा स्थान को साफ करें। लाल कपड़ा बिछाएं और चौकी रखें।","en":"Clean the puja area. Spread the red cloth and place the platform."}},
+      {"title":{"hi":"गणेश स्थापना","en":"Idol Setup"}, "desc":{"hi":"चौकी पर गणेश जी की मूर्ति या चित्र स्थापित करें। सामने छोटी कटोरियां रखें।","en":"Place Ganesh idol/picture on the platform. Arrange small bowls in front."}},
+      {"title":{"hi":"आवाहन","en":"Invocation"}, "desc":{"hi":"दीपक जलाएं और अगरबत्ती लगाएं। गणेश जी का ध्यान करें।","en":"Light the lamp and incense. Meditate on Lord Ganesha."}},
+      {"title":{"hi":"पंचामृत स्नान","en":"Ritual Bath"}, "desc":{"hi":"जल से मूर्ति को स्नान करवाएं (चित्र होने पर छोड़ें)।","en":"If using idol, perform ritual bath with water (skip for picture)."}},
+      {"title":{"hi":"श्रृंगार","en":"Decoration"}, "desc":{"hi":"हल्दी, कुमकुम और चंदन से तिलक लगाएं। फूल चढ़ाएं।","en":"Apply tilak with turmeric, kumkum, and sandalwood. Offer flowers."}},
+      {"title":{"hi":"दूर्वा अर्पण","en":"Durva Offering"}, "desc":{"hi":"21 दूर्वा की पत्तियां चढ़ाएं, मंत्र के साथ।","en":"Offer 21 durva grass leaves while chanting mantra."}},
+      {"title":{"hi":"मोदक भोग","en":"Modak Offering"}, "desc":{"hi":"मोदक और मिठाई का भोग लगाएं।","en":"Offer modak and sweets as prasad."}},
+      {"title":{"hi":"आरती","en":"Aarti"}, "desc":{"hi":"दीपक से आरती करें और मंत्र का उच्चारण करें।","en":"Perform aarti while reciting the mantra."}}
+    ],
+    "mantras": [
+      {
+        "title":{"hi":"गणपति मूल मंत्र","en":"Ganapati Moola Mantra"},
+        "text":"ॐ गं गणपतये नमः",
+        "ttsPreferred": true
+      },
+      {
+        "title":{"hi":"गणेश आरती","en":"Ganesh Aarti"},
+        "text":"जय गणेश जय गणेश जय गणेश देवा। माता जाकी पार्वती पिता महादेवा॥",
+        "ttsPreferred": true
+      },
+      {
+        "title":{"hi":"प्रार्थना","en":"Closing Prayer"},
+        "text":"वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+        "ttsPreferred": true
+      }
+    ]
+  }
+]
